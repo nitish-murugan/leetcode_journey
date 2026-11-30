@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/nitish-murugan/leetcode_journey/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1306-minimum-absolute-difference](https://github.com/nitish-murugan/leetcode_journey/tree/master/1306-minimum-absolute-difference) |
 | [1310-watering-plants](https://github.com/nitish-murugan/leetcode_journey/tree/master/1310-watering-plants) |
+| [1357-apply-discount-every-n-orders](https://github.com/nitish-murugan/leetcode_journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1408-string-matching-in-an-array](https://github.com/nitish-murugan/leetcode_journey/tree/master/1408-string-matching-in-an-array) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/nitish-murugan/leetcode_journey/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/nitish-murugan/leetcode_journey/tree/master/1476-count-negative-numbers-in-a-sorted-matrix) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0966-binary-subarrays-with-sum](https://github.com/nitish-murugan/leetcode_journey/tree/master/0966-binary-subarrays-with-sum) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/nitish-murugan/leetcode_journey/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/nitish-murugan/leetcode_journey/tree/master/1264-maximum-number-of-words-you-can-type) |
+| [1357-apply-discount-every-n-orders](https://github.com/nitish-murugan/leetcode_journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2107-find-unique-binary-string](https://github.com/nitish-murugan/leetcode_journey/tree/master/2107-find-unique-binary-string) |
 | [2169-simple-bank-system](https://github.com/nitish-murugan/leetcode_journey/tree/master/2169-simple-bank-system) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/nitish-murugan/leetcode_journey/tree/master/2274-keep-multiplying-found-values-by-two) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nitish-murugan/leetcode_journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [1357-apply-discount-every-n-orders](https://github.com/nitish-murugan/leetcode_journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2169-simple-bank-system](https://github.com/nitish-murugan/leetcode_journey/tree/master/2169-simple-bank-system) |
 ## Binary Search Tree
 |  |
